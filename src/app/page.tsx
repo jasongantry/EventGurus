@@ -16,6 +16,7 @@ export default function Home() {
           sizes="100vw"
           className="object-cover object-[center_45%]"
         />
+        <div className="absolute inset-0 bg-black/35" aria-hidden />
         <Container className="relative py-16 md:py-24">
           <h1 className="max-w-3xl text-4xl font-bold tracking-tight [text-shadow:0_2px_12px_rgb(0_0_0/0.7)] sm:text-6xl">
             Pioneering party planning &amp; events management in Australia
