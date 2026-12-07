@@ -19,7 +19,7 @@ export default function Home() {
           aria-hidden
         />
         <Container className="relative py-24 md:py-32">
-          <p className="text-sm font-semibold tracking-wider text-gold uppercase">
+          <p className="text-sm font-semibold tracking-wider text-brand uppercase">
             Event Gurus Australia
           </p>
           <h1 className="mt-4 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">

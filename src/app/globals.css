@@ -2,13 +2,13 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #12141f;
+  --foreground: #171717;
 
-  /* Event Gurus brand (placeholder until the logo artwork lands): deep
-     midnight navy as the bold primary, warm gold as the accent. */
-  --color-bold: #141a3a;
-  --color-bold-deep: #0b0f26;
-  --color-gold: #f2b33d;
+  /* Event Gurus brand, from the logo: charcoal as the bold primary,
+     logo red as the accent. */
+  --color-bold: #1c1c1c;
+  --color-bold-deep: #111111;
+  --color-brand: #dd4128;
   --color-paper: #f6f4ef;
   --color-ink-soft: #5c6072;
   --color-line: #e5e2da;
@@ -19,8 +19,8 @@
   --secondary-foreground: var(--color-bold);
   --muted: var(--color-paper);
   --muted-foreground: var(--color-ink-soft);
-  --accent: var(--color-gold);
-  --accent-foreground: var(--color-bold-deep);
+  --accent: var(--color-brand);
+  --accent-foreground: #ffffff;
   --destructive: #dc2626;
 
   --border: var(--color-line);
@@ -34,7 +34,7 @@
 
   --color-bold: var(--color-bold);
   --color-bold-deep: var(--color-bold-deep);
-  --color-gold: var(--color-gold);
+  --color-brand: var(--color-brand);
   --color-paper: var(--color-paper);
   --color-ink-soft: var(--color-ink-soft);
 
