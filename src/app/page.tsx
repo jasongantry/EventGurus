@@ -9,15 +9,15 @@ export default function Home() {
     <>
       <section className="relative overflow-hidden bg-bold text-white">
         <Image
-          src="/brand/header-photo.jpg"
+          src="/brand/header-poster.jpg"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_45%]"
+          className="object-cover"
         />
         <video
-          poster="/brand/header-photo.jpg"
+          poster="/brand/header-poster.jpg"
           autoPlay
           muted
           loop
