@@ -10,7 +10,7 @@ export const brands: Brand[] = [
   {
     name: "Get Loose",
     description:
-      "A market leader in hens and bucks parties since 2014, with a huge network of venues, boats, entertainers, activities and transport. Our party planners help every group build a package that's uniquely theirs.",
+      "A market leader in parties for all occasions since 2014, with a huge network of venues, boats, entertainers, activities and transport. Our party planners help every group build a package that's uniquely theirs.",
     url: "https://www.getloose.com.au/",
     displayUrl: "getloose.com.au",
     logo: { src: "/brands/get-loose.png", width: 800, height: 117 },
@@ -26,7 +26,7 @@ export const brands: Brand[] = [
   {
     name: "Party Hero",
     description:
-      "A marketplace connecting people planning parties and events with the suppliers who make them happen – search by category, location and event type to find the right fit.",
+      "A marketplace connecting people planning parties and events with 6000+ suppliers who make them happen – search by category, location and event type to find the right fit.",
     url: "https://partyhero.com.au/",
     displayUrl: "partyhero.com.au",
     logo: { src: "/brands/party-hero.png", width: 973, height: 108 },
