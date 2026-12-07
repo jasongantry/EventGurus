@@ -21,10 +21,6 @@ export default function Home() {
           <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
             Pioneering party planning &amp; events management in Australia
           </h1>
-          <p className="mt-6 max-w-xl text-lg text-white/80">
-            We&apos;re a small team with big ideas, building the brands
-            Australians use to plan, book and celebrate their best events.
-          </p>
         </Container>
       </section>
 
@@ -41,10 +37,8 @@ export default function Home() {
               management industry in Australia. Since 2014 we&apos;ve built a
               large network of venues, charter boats, entertainers and activity
               suppliers, and we&apos;ve grown a family of brands that make
-              planning a party simple.
-            </p>
-            <p>
-              Our portfolio keeps growing as we invest in new opportunities.
+              planning a party simple. Our portfolio keeps growing as we invest
+              in new opportunities.
             </p>
           </div>
         </Container>
@@ -74,10 +68,7 @@ export default function Home() {
                     className="h-auto max-h-14 w-full max-w-60 object-contain object-left"
                   />
                 </div>
-                <p className="mt-6 text-xs font-semibold tracking-wider text-ink-soft uppercase">
-                  {brand.tagline}
-                </p>
-                <p className="mt-3 flex-1 text-sm text-ink-soft">
+                <p className="mt-6 flex-1 text-sm text-ink-soft">
                   {brand.description}
                 </p>
                 <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-bold group-hover:underline">
