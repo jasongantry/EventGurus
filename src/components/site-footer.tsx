@@ -40,8 +40,6 @@ export function SiteFooter() {
             <a href="tel:1300438566" className="hover:text-foreground">
               1300 438 566
             </a>
-            <span className="mx-2">|</span>
-            Suite 12, 2-14 Bayswater Road, Potts Point NSW 2011
           </p>
           <p>
             &copy; Event Gurus Australia&trade;
