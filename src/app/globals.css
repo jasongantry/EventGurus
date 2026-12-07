@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #12141f;
+
+  /* Event Gurus brand (placeholder until the logo artwork lands): deep
+     midnight navy as the bold primary, warm gold as the accent. */
+  --color-bold: #141a3a;
+  --color-bold-deep: #0b0f26;
+  --color-gold: #f2b33d;
+  --color-paper: #f6f4ef;
+  --color-ink-soft: #5c6072;
+  --color-line: #e5e2da;
+
+  --primary: var(--color-bold);
+  --primary-foreground: #ffffff;
+  --secondary: var(--color-paper);
+  --secondary-foreground: var(--color-bold);
+  --muted: var(--color-paper);
+  --muted-foreground: var(--color-ink-soft);
+  --accent: var(--color-gold);
+  --accent-foreground: var(--color-bold-deep);
+  --destructive: #dc2626;
+
+  --border: var(--color-line);
+  --input: var(--color-line);
+  --ring: var(--color-bold);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-bold: var(--color-bold);
+  --color-bold-deep: var(--color-bold-deep);
+  --color-gold: var(--color-gold);
+  --color-paper: var(--color-paper);
+  --color-ink-soft: var(--color-ink-soft);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-geist-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
