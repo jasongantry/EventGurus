@@ -14,7 +14,7 @@ export function SiteFooter() {
           </p>
         </div>
         <div>
-          <p className="text-xs font-semibold tracking-wider text-brand uppercase">
+          <p className="text-xs font-semibold tracking-wider text-foreground uppercase">
             Our brands
           </p>
           <ul className="mt-3 space-y-2">
