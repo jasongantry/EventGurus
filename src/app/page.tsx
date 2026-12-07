@@ -8,17 +8,20 @@ export default function Home() {
   return (
     <>
       <section className="relative overflow-hidden bg-bold text-white">
+        <Image
+          src="/brand/header-photo.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_45%]"
+        />
         <div
-          className="pointer-events-none absolute inset-0 opacity-15"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle at 1px 1px, white 1px, transparent 0)",
-            backgroundSize: "32px 32px",
-          }}
+          className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/50 to-black/20"
           aria-hidden
         />
-        <Container className="relative py-24 md:py-32">
-          <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
+        <Container className="relative py-28 md:py-40">
+          <h1 className="max-w-3xl text-4xl font-bold tracking-tight drop-shadow-lg sm:text-6xl">
             Pioneering party planning &amp; events management in Australia
           </h1>
         </Container>
