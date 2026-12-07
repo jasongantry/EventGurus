@@ -26,7 +26,7 @@ export const brands: Brand[] = [
   {
     name: "Party Hero",
     description:
-      "A marketplace connecting people planning parties and events with 6000+ suppliers who make them happen – search by category, location and event type to find the right fit.",
+      "A marketplace connecting people planning parties and events with thousands of suppliers who make them happen – search by category, location and event type to find the right fit.",
     url: "https://partyhero.com.au/",
     displayUrl: "partyhero.com.au",
     logo: { src: "/brands/party-hero.png", width: 973, height: 108 },
