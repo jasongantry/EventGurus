@@ -2,7 +2,6 @@ import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
 import { Container } from "@/components/container";
-import { Button } from "@/components/ui/button";
 import { brands } from "@/lib/brands";
 
 export default function Home() {
@@ -19,34 +18,20 @@ export default function Home() {
           aria-hidden
         />
         <Container className="relative py-24 md:py-32">
-          <p className="text-sm font-semibold tracking-wider text-brand uppercase">
-            Event Gurus Australia
-          </p>
-          <h1 className="mt-4 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
-            Pioneering party planning &amp; events management in Australia.
+          <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
+            Pioneering party planning &amp; events management in Australia
           </h1>
           <p className="mt-6 max-w-xl text-lg text-white/80">
             We&apos;re a small team with big ideas, building the brands
             Australians use to plan, book and celebrate their best events.
           </p>
-          <div className="mt-8">
-            <Button
-              size="lg"
-              className="h-11 bg-accent px-6 text-base text-accent-foreground hover:bg-accent/90"
-              nativeButton={false}
-              render={<a href="#brands">Explore Our Brands</a>}
-            />
-          </div>
         </Container>
       </section>
 
-      <section id="about" className="scroll-mt-16 py-20">
+      <section className="py-20">
         <Container className="grid gap-10 md:grid-cols-[1fr_2fr]">
           <div>
-            <p className="text-sm font-semibold tracking-wider text-bold uppercase">
-              About us
-            </p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight">
+            <h2 className="text-3xl font-bold tracking-tight">
               Big ideas, built for celebrating
             </h2>
           </div>
@@ -59,21 +44,15 @@ export default function Home() {
               planning a party simple.
             </p>
             <p>
-              From hens and bucks weekends to harbour cruises, birthdays and
-              corporate functions, each of our brands focuses on doing one thing
-              really well – and our portfolio keeps growing as we invest in new
-              opportunities.
+              Our portfolio keeps growing as we invest in new opportunities.
             </p>
           </div>
         </Container>
       </section>
 
-      <section id="brands" className="scroll-mt-16 bg-paper py-20">
+      <section className="bg-paper py-20">
         <Container>
-          <p className="text-sm font-semibold tracking-wider text-bold uppercase">
-            Our brands
-          </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight">
+          <h2 className="text-3xl font-bold tracking-tight">
             The Event Gurus family
           </h2>
 

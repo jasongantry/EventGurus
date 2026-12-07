@@ -4,11 +4,11 @@ import { brands } from "@/lib/brands";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto bg-bold-deep text-white">
+    <footer className="mt-auto border-t border-border bg-white text-foreground">
       <Container className="flex flex-col gap-8 py-12 md:flex-row md:items-start md:justify-between">
         <div className="max-w-sm">
-          <Logo dark />
-          <p className="mt-4 text-sm text-white/70">
+          <Logo />
+          <p className="mt-4 text-sm text-ink-soft">
             Pioneering the party planning and events management industry in
             Australia.
           </p>
@@ -24,7 +24,7 @@ export function SiteFooter() {
                   href={brand.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-white/80 transition-colors hover:text-white"
+                  className="text-sm text-ink-soft transition-colors hover:text-foreground"
                 >
                   {brand.name}
                 </a>
@@ -33,11 +33,11 @@ export function SiteFooter() {
           </ul>
         </div>
       </Container>
-      <div className="border-t border-white/10">
-        <Container className="flex flex-col gap-2 py-6 text-xs text-white/50 sm:flex-row sm:justify-between">
+      <div className="border-t border-border">
+        <Container className="flex flex-col gap-2 py-6 text-xs text-ink-soft sm:flex-row sm:justify-between">
           <p>
             Ph.{" "}
-            <a href="tel:1300438566" className="hover:text-white">
+            <a href="tel:1300438566" className="hover:text-foreground">
               1300 438 566
             </a>
             <span className="mx-2">|</span>
