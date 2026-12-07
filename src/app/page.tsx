@@ -16,12 +16,8 @@ export default function Home() {
           sizes="100vw"
           className="object-cover object-[center_45%]"
         />
-        <div
-          className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/50 to-black/20"
-          aria-hidden
-        />
         <Container className="relative py-28 md:py-40">
-          <h1 className="max-w-3xl text-4xl font-bold tracking-tight drop-shadow-lg sm:text-6xl">
+          <h1 className="max-w-3xl text-4xl font-bold tracking-tight [text-shadow:0_2px_12px_rgb(0_0_0/0.7)] sm:text-6xl">
             Pioneering party planning &amp; events management in Australia
           </h1>
         </Container>
