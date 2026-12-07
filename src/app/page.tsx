@@ -17,7 +17,6 @@ export default function Home() {
           className="object-cover object-[center_45%]"
         />
         <video
-          src="/brand/header-video.mp4"
           poster="/brand/header-photo.jpg"
           autoPlay
           muted
@@ -25,7 +24,14 @@ export default function Home() {
           playsInline
           aria-hidden
           className="absolute inset-0 size-full object-cover motion-reduce:hidden"
-        />
+        >
+          <source
+            src="/brand/header-video-mobile.mp4"
+            type="video/mp4"
+            media="(max-width: 767px)"
+          />
+          <source src="/brand/header-video.mp4" type="video/mp4" />
+        </video>
         <div className="absolute inset-0 bg-black/35" aria-hidden />
         <Container className="relative py-28 md:py-40">
           <h1 className="mx-auto max-w-3xl text-center text-4xl font-bold tracking-tight [text-shadow:0_2px_12px_rgb(0_0_0/0.7)] sm:text-6xl">
@@ -67,15 +73,15 @@ export default function Home() {
                 href={brand.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col rounded-2xl border border-border bg-white p-7 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                className="group flex flex-col items-center rounded-2xl border border-border bg-white p-7 text-center shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
-                <div className="flex h-16 items-center">
+                <div className="flex h-16 w-full items-center justify-center">
                   <Image
                     src={brand.logo.src}
                     alt={`${brand.name} logo`}
                     width={brand.logo.width}
                     height={brand.logo.height}
-                    className="h-auto max-h-14 w-full max-w-60 object-contain object-left"
+                    className="h-auto max-h-14 w-full max-w-60 object-contain"
                   />
                 </div>
                 <p className="mt-6 flex-1 text-sm text-ink-soft">
