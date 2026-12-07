@@ -62,7 +62,7 @@ export default function Home() {
 
       <section className="bg-paper py-20">
         <Container>
-          <h2 className="text-3xl font-bold tracking-tight">
+          <h2 className="text-center text-3xl font-bold tracking-tight">
             The Event Gurus family
           </h2>
 
